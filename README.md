@@ -72,3 +72,7 @@ python3 -m venv .venv
 ## License
 
 MIT
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for the threat model, security controls, known limits, and private vulnerability reporting.
